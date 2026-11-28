@@ -52,5 +52,5 @@ tick **Enforce HTTPS** in the repository's Pages settings after it appears.
 ## Note on the legal pages
 
 `terms.html` and `privacy.html` were drafted to describe what the app actually
-does — including the 0.01% builder fee, which the app no longer discloses via a
+does — including the 0.03% builder fee, which the app no longer discloses via a
 popup. They have not been through legal review.
