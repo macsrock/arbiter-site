@@ -17,7 +17,7 @@
 
 <header class="page"><div class="wrap">
   <h1>Terms of Service</h1>
-  <p class="upd">Last updated 23 September 2026</p>
+  <p class="upd">Last updated 28 November 2026</p>
 </div></header>
 
 <main><div class="wrap">
@@ -28,7 +28,8 @@ do not agree, do not use the app.</p>
 
 <h2>1. What Arbiter is</h2>
 <p>Arbiter is a <strong>non-custodial wallet</strong> for the Arbitrum network with
-trading on Hyperliquid built in. Keys are generated on your device and stored on
+trading on Hyperliquid built in: perpetual futures, spot tokens and, where
+Hyperliquid offers them, prediction markets. Keys are generated on your device and stored on
 your device. We never hold, control or have access to your funds, your seed
 phrase or your private keys.</p>
 
@@ -44,8 +45,18 @@ trade you place through the app. The fee is collected by Hyperliquid at the
 protocol level and paid to Arbiter. It is charged <strong>in addition to
 Hyperliquid's own trading fees</strong>, which we do not receive.</p>
 
-<p>Before your first trade, the app signs a one-time authorisation permitting
-this fee, as Hyperliquid requires. The current rate is always stated in the
+<p>On prediction-market shares the builder fee is the same 0.03%, of what you
+pay when you buy and what you receive when you sell. Arbiter takes nothing when
+a market settles. Hyperliquid's own fees on these markets are separate: they can
+apply when you sell and when a winning share is paid out, and can be higher on
+markets run by third-party deployers. The order sheet shows the fees on each
+order before you confirm. A fee Hyperliquid takes from a winning payout is
+charged when the market settles and isn't on the order sheet, so what you
+receive can be less than the payout the sheet shows.</p>
+
+<p>Before your first trade, the app signs a one-time authorisation, as
+Hyperliquid requires, permitting a builder fee of up to 0.05% on any trade,
+prediction markets included. The current rate is always stated in the
 latest version of these terms.</p>
 
 <p>Other charges you may encounter, none of which are ours:</p>
@@ -75,33 +86,55 @@ updated rate appears in the app.</p>
 fill at the trigger price, and in fast markets may fill materially worse.
 Network congestion, exchange downtime or connectivity loss may prevent an order
 being placed, modified or cancelled at all.</p>
+<div class="callout warn">
+  <p><strong>Prediction markets can go to zero.</strong> A share in a prediction
+  market usually pays $1 if its side wins and nothing if it loses, so if you are
+  wrong you lose everything you paid for it. Some markets pay part of $1
+  instead, as their rules set out.</p>
+</div>
+<p>Each prediction market is decided by its own rules. Most are created by
+third-party deployers, who fill in one of Hyperliquid's standard market
+templates (the teams, dates, sources or price levels) and settle the market
+themselves. Hyperliquid creates and settles its own daily price markets, which
+come with no written rules: for those the app shows our own short summary, and
+the market is decided by how Hyperliquid settles it, even where that differs
+from our summary. Read the rules before you buy. A market can stop taking buys while it waits for its
+result, and many trade thinly, so you may not be able to sell before the result
+at the price you want, or at all.</p>
 
 <h2>4. No advice</h2>
 <p>Arbiter provides software. It does not provide investment, financial, legal or
 tax advice, and nothing in the app or on this site is a recommendation to buy,
-sell or hold anything. Prices, charts, funding rates and any other market data
-are provided for information only, come from third parties, and may be delayed
-or wrong. Decisions you make are your own.</p>
+sell or hold anything. Prices, charts, funding rates, the chances shown on
+prediction markets and any other market data are provided for information only,
+come from third parties, and may be delayed or wrong. A chance is the market's
+price read as a percentage, not our forecast. Decisions you make are your own.</p>
 
 <h2>5. Third-party services</h2>
 <p>Arbiter connects to services we do not operate and cannot control:</p>
 <ul>
   <li><strong>Hyperliquid</strong> — the exchange your orders are placed on and
-      your trading balance is held with. Deposits leave your wallet and become
+      your trading balance is held with. It also hosts the prediction markets in
+      Predict, settles the ones it creates itself, and decides where they are
+      offered. Deposits leave your wallet and become
       subject to Hyperliquid's own
       <a href="https://app.hyperliquid.xyz/terms" target="_blank" rel="noopener">Terms of Use</a>
       and risks.</li>
   <li><strong>Markets and assets from third-party deployers and bridges.</strong>
       Some markets and tokens you can trade through Arbiter are not listed by
       Hyperliquid itself: they are deployed on it by independent parties
-      (HIP-3 market deployers), or are bridged or tokenised versions of assets
+      (HIP-3 market deployers, and the HIP-4 deployers who create and settle most
+      prediction markets), or are bridged or tokenised versions of assets
       issued by other companies. Each is run by its issuer under its own terms,
       which apply to you when you trade or hold it, and each carries its own
       risks, including the bridge or issuer failing, a market being halted,
-      delisted or settled by its deployer, and prices that differ from the
-      underlying asset. Arbiter is not affiliated with these parties and does
+      delisted or settled by its deployer, a prediction market being decided in
+      a way you disagree with, and prices that differ from the underlying
+      asset. Arbiter is not affiliated with these parties and does
       not endorse their products. They include:
       <ul>
+        <li><strong>Outcome.xyz</strong> — most of the prediction markets in Predict
+            (<a href="https://outcome.xyz/terms" target="_blank" rel="noopener">Terms of Service</a>)</li>
         <li><strong>Hyperunit</strong> — bridged BTC, ETH, SOL and other spot
             assets (<a href="https://docs.hyperunit.xyz/legal/terms-of-service" target="_blank" rel="noopener">Terms of Service</a>)</li>
         <li><strong>trade.xyz</strong> — stock, index and commodity perpetuals
@@ -115,6 +148,8 @@ or wrong. Decisions you make are your own.</p>
         <li><strong>xStocks</strong> — tokenised stocks
             (<a href="https://xstocks.com/documents/xstocks-terms-of-service.pdf" target="_blank" rel="noopener">Terms of Service</a>)</li>
       </ul>
+      Each prediction market's page in the app names who runs and settles it;
+      check that deployer's terms before you trade.
       Tokenised stocks are generally not available to US persons or in other
       restricted jurisdictions; check the issuer's terms before you trade.</li>
   <li><strong>Exchange providers</strong> for swaps, including
@@ -148,10 +183,20 @@ you are responsible for any taxes on them.</p>
 
 <h2>7. Eligibility and your responsibilities</h2>
 <p>You must be of legal age in your jurisdiction and legally permitted to use a
-self-custody wallet and trade derivatives where you live. It is your
+self-custody wallet and trade derivatives and prediction markets where you
+live. It is your
 responsibility to determine that, and to meet any tax obligations arising from
 your activity. Do not use Arbiter if doing so would breach the law that applies
 to you, or where you are subject to sanctions.</p>
+<p>Hyperliquid's own <a href="https://app.hyperliquid.xyz/terms" target="_blank" rel="noopener">Terms of Use</a>
+bar some people from using Hyperliquid's interface at all, keep more people and
+places out of its prediction markets, and forbid using a VPN or any other means
+to get around those restrictions. Your deposits and trades on Hyperliquid are
+subject to those terms (see section 5), so read them before you trade.</p>
+<p>Before you can buy prediction-market shares, Arbiter asks Hyperliquid's
+location check, which is based on the network you connect from. Don't use a VPN
+or any other means to get around it. If it lets you see prediction markets,
+that does not mean trading them is legal for you.</p>
 <p>You are responsible for keeping your seed phrase, PIN and device secure, for
 the accuracy of every address and amount you enter, and for the consequences of
 transactions you sign. Blockchain transactions cannot be reversed.</p>
@@ -161,12 +206,21 @@ transactions you sign. Blockchain transactions cannot be reversed.</p>
 the wallet is self-custody, your funds remain yours and recoverable with your
 seed phrase in any compatible wallet, regardless of what happens to the app or
 to us.</p>
+<p>Prediction markets (the Predict tab) are offered only where Hyperliquid offers
+them. Whenever the trading side of the app is open, it asks Hyperliquid whether
+they are offered where you are. Unless it answers that they are, Predict doesn't
+list them and you can't buy them. Shares you already hold stay on your Portfolio
+until their market is decided. The app doesn't block selling them, subject to
+the minimum order size shown in the app, but that doesn't mean selling is
+allowed for you: if Hyperliquid's terms exclude you, section 7 applies to
+selling too. Prediction markets use real money only and are not part of
+practice mode.</p>
 
 <h2>9. Warranties and liability</h2>
 <p>Arbiter is provided "as is" and "as available", without warranty of any kind,
 to the fullest extent permitted by law. To that same extent, Cake Labs is not
-liable for lost profits, lost funds, missed or failed trades, liquidations, or
-any indirect or consequential loss arising from your use of the app or of the
+liable for lost profits, lost funds, missed or failed trades, liquidations, how a
+prediction market is decided or settled, or any indirect or consequential loss arising from your use of the app or of the
 third-party services it connects to.</p>
 <p>Nothing in these terms excludes liability that cannot lawfully be excluded.</p>
 

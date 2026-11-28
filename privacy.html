@@ -17,7 +17,7 @@
 
 <header class="page"><div class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="upd">Last updated 23 September 2026</p>
+  <p class="upd">Last updated 28 November 2026</p>
 </div></header>
 
 <main><div class="wrap">
@@ -111,6 +111,18 @@ necessary to trade, and orders are signed by your device and sent directly to
 Hyperliquid. Your address, positions and trading history are recorded on
 Hyperliquid's public ledger. Orders also carry Arbiter's builder code, which is
 how the fee described in our <a href="terms.html">terms</a> is attributed.</p>
+<p>The app also sends Hyperliquid your wallet address when you aren't trading.
+While a wallet is open, its home screen reads your trading balance from
+Hyperliquid about every 30 seconds, even if you have never deposited, and an
+Arbiter Home Screen widget, if you add one, reads it from time to time while the
+app is closed. These requests go from your device, so Hyperliquid also sees the
+IP address they come from.</p>
+<p>Whenever the trading side of the app is open (Portfolio, Markets, Predict or
+a prediction market's page, in practice mode too), the app also asks Hyperliquid
+whether prediction markets are offered where you are. That request carries your
+wallet address, and Hyperliquid answers based on the network (IP address) it
+comes from. The app keeps the answer in memory while it runs. It is never saved
+on your device or sent to us.</p>
 
 <h3>On-ramp providers</h3>
 <p>If you buy crypto with a card or bank transfer, you are handed to a regulated
@@ -151,8 +163,8 @@ fixed. These reports are not intended to contain your address, balances, keys or
 seed phrase.</p>
 
 <h2>5. What is public by design</h2>
-<p>Arbitrum and Hyperliquid are public networks. Your address, balances,
-transactions, open positions and trading history are visible to anyone who looks,
+<p>Arbitrum and Hyperliquid are public networks. Your address, balances
+(including any prediction-market shares), transactions, open positions and trading history are visible to anyone who looks,
 permanently, whether or not you use Arbiter. This is a property of the
 blockchain, not of this app.</p>
 <p>If you claim a username and join a leaderboard, your <strong>username, rank
@@ -169,8 +181,11 @@ jurisdiction, and we do not knowingly collect information from them.</p>
 <ul>
   <li>Don't want an address shared with an on-ramp? Don't use Buy — fund the
       wallet by transferring in instead.</li>
-  <li>Don't want Hyperliquid to have your address? Use Arbiter as a wallet only
-      and don't deposit to trading.</li>
+  <li>Don't want Hyperliquid to see your address? Arbiter can't offer that: while
+      a wallet is open, its home screen asks Hyperliquid for your trading
+      balance, even if you have never deposited, and the trading side asks about
+      your account and Hyperliquid's location check. If you don't want
+      Hyperliquid to see an address, don't open that wallet in Arbiter.</li>
   <li>Prefer a different node? Change it in <strong>Settings → Nodes</strong>.</li>
   <li>Don't want a username or a place on a leaderboard? Don't claim one — or
       leave the board or delete the name in <strong>Settings → Trading account

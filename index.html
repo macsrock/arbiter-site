@@ -171,8 +171,11 @@
   .disclaimer{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);
               font-size:12.5px;line-height:1.7;max-width:75ch}
 
-/* a lone last card (7, 10, … cards in three columns) spans the row */
-@media (min-width: 900px){.grid > .card:last-child:nth-child(3n+1){grid-column:1 / -1}}
+/* a short last row in the three-column grid (7, 8, 10, 11 … cards) fills the row;
+   the undo below has the same specificity, so it wins in the 1- and 2-column layouts */
+.grid > .card:last-child:nth-child(3n+1){grid-column:1 / -1}
+.grid > .card:last-child:nth-child(3n+2){grid-column:span 2}
+@media (max-width:860px){.grid > .card:last-child:nth-child(n){grid-column:auto}}
 </style>
 </head>
 <body>
@@ -230,6 +233,14 @@
       <h3>Perps, natively</h3>
       <p>Long or short with leverage on Hyperliquid's order book. Market, limit,
          stop-loss, take-profit and stop-limit, all signed locally.</p>
+    </div>
+    <div class="card">
+      <div class="ic ic-r">🎯</div>
+      <h3>Prediction markets</h3>
+      <p>Buy Yes or No shares on Hyperliquid's prediction markets — sports
+         results, crypto prices and more. A share usually pays $1 if its side
+         wins and nothing if it loses. Real USDC only, and only where
+         Hyperliquid offers them.</p>
     </div>
     <div class="card">
       <div class="ic ic-g">📝</div>
@@ -363,7 +374,8 @@
     Arbiter is a self-custody wallet. You hold your own keys, and no one else can
     recover them for you — including us. Trading perpetual futures carries
     substantial risk, including the total loss of your margin; leverage magnifies
-    losses as well as gains. Arbiter charges a 0.03% builder fee on trade value,
+    losses as well as gains. A prediction-market share can lose everything you
+    paid for it. Arbiter charges a 0.03% builder fee on trade value,
     collected by Hyperliquid and paid to Arbiter, on top of Hyperliquid's own
     fees — see the <a href="terms.html" style="color:var(--muted);text-decoration:underline">terms</a>.
     Nothing here is financial advice. Arbiter is not available where its use
